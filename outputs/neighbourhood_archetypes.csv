@@ -1,0 +1,6 @@
+cluster,n_areas,population,fmi_mean,imd_mean,pct_urban,score_gp,score_school,score_supermarket,score_green_space,score_pharmacy,score_post_office,score_transit,score_leisure,score_library,archetype
+4,16346,23412140,86.64,18.38,100.0,84.38,89.08,86.38,95.41,88.88,79.83,95.52,75.04,85.2,Urban Centre (high access)
+2,11984,17099260,81.56,19.91,100.0,84.53,89.47,85.99,94.66,89.11,79.37,95.59,74.54,40.81,Suburban Connected
+1,4720,6743195,80.47,21.56,100.0,84.56,88.89,85.77,59.95,89.2,78.65,95.7,73.38,68.14,Mixed Suburban
+3,5312,7388000,31.45,17.87,0.11,33.71,34.19,26.85,83.06,29.14,23.59,29.9,14.01,8.59,Rural Outskirts
+0,4177,5728170,20.81,19.51,0.0,25.47,25.8,19.61,39.38,21.33,17.42,22.86,9.66,5.8,Remote Rural

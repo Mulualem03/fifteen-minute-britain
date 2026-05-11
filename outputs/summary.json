@@ -1,0 +1,22 @@
+{
+  "n_areas": 42539,
+  "n_england": 33654,
+  "n_wales": 1909,
+  "n_scotland": 6976,
+  "total_population": 60370765,
+  "fmi_mean": 71.17,
+  "fmi_median": 82.09,
+  "fmi_urban_mean": 83.91,
+  "fmi_rural_mean": 26.75,
+  "pct_true_15min": 32.9,
+  "pct_near_15min": 75.8,
+  "n_left_behind_areas": 5772,
+  "pop_left_behind": 8006070,
+  "pop_left_behind_pct": 13.3,
+  "lm_r2": 0.924,
+  "rf_cv_r2": 0.924,
+  "rf_cv_mae": 5.33,
+  "spatial_cv_r2_mean": 0.838,
+  "spatial_cv_r2_min": -0.002,
+  "counterfactual_improvement_5min": 9.98
+}

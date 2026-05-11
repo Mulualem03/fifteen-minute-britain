@@ -1,0 +1,4 @@
+country,n_areas,population,fmi_mean,fmi_median,pct_true_15min
+England,33654,51979623,72.35,82.39,33.7
+Scotland,6976,5446718,67.37,81.0,30.05
+Wales,1909,2944424,64.25,80.26,27.5

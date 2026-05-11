@@ -1,0 +1,12 @@
+held_out_region,n_areas,r2,mae
+South West,3327,0.935,5.72
+Wales,1909,0.934,5.62
+East of England,3692,0.933,5.56
+South East,5450,0.929,5.51
+Scotland,6976,0.923,5.88
+East Midlands,2826,0.922,5.39
+North East,1764,0.919,5.38
+West Midlands,3527,0.912,5.09
+Yorkshire and The Humber,3434,0.912,5.09
+North West,4640,0.903,5.06
+London,4994,-0.002,4.73
